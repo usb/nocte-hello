@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.nocte.Hello</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <update_contact>boban.spiroski@nocte.org</update_contact>
+  <name>Hello</name>
+  <summary>A simple Hello World application</summary>
+  <description>
+    <p>A minimal GNOME application written in C with GTK 4 and libadwaita.</p>
+  </description>
+  <launchable type="desktop-id">org.nocte.Hello.desktop</launchable>
+  <url type="homepage">https://nocte.org/hello</url>
+  <url type="bugtracker">https://github.com/usb/nocte-hello/issues</url>
+  <url type="vcs-browser">https://github.com/usb/nocte-hello</url>
+  <developer id="org.nocte">
+    <name translate="no">Boban Spiroski</name>
+  </developer>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.0" date="2026-12-13"/>
+  </releases>
+</component>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<gresources>
+  <gresource prefix="/org/nocte/Hello">
+    <file preprocess="xml-stripblanks">nocte-hello-window.ui</file>
+    <file preprocess="xml-stripblanks">shortcuts-dialog.ui</file>
+    <file>org.nocte.Hello.metainfo.xml</file>
+    <file alias="icons/scalable/apps/org.nocte.Hello.svg" preprocess="xml-stripblanks">icons/org.nocte.Hello.svg</file>
+  </gresource>
+</gresources>

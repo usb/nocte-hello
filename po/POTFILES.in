@@ -1,0 +1,7 @@
+# Files with translatable strings, relative to the project root.
+data/org.nocte.Hello.desktop.in
+data/org.nocte.Hello.gschema.xml
+data/org.nocte.Hello.metainfo.xml.in
+src/nocte-hello-application.c
+src/nocte-hello-window.ui
+src/shortcuts-dialog.ui
