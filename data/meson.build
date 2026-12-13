@@ -40,7 +40,10 @@ install_data(application_id + '.gschema.xml',
 )
 
 # Compiled into the build directory, so that the app also runs uninstalled with meson devenv.
-gnome.compile_schemas(build_by_default: true)
+gnome.compile_schemas(
+  build_by_default: true,
+  depend_files: 'org.nocte.Hello.gschema.xml',
+)
 
 glib_compile_schemas = find_program('glib-compile-schemas', required: false)
 if glib_compile_schemas.found()
