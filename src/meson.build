@@ -11,20 +11,19 @@ nocte_hello_sources = [
   'nocte-hello-window.c',
 ]
 
-nocte_hello_sources += gnome.compile_resources('nocte-hello-resources',
-  'nocte-hello.gresource.xml',
+nocte_hello_resources = gnome.compile_resources('nocte-hello-resources', 'nocte-hello.gresource.xml',
   c_name: 'nocte_hello',
   source_dir: [meson.project_build_root() / 'data', meson.project_source_root() / 'data'],
   dependencies: metainfo_file,
 )
 
-nocte_hello_deps = [
+nocte_hello_dependencies = [
   dependency('gtk4', version: '>= 4.20'),
   dependency('libadwaita-1', version: '>= 1.8'),
 ]
 
-executable('nocte-hello', nocte_hello_sources,
-  dependencies: nocte_hello_deps,
+executable('nocte-hello', nocte_hello_sources + nocte_hello_resources,
+  dependencies: nocte_hello_dependencies,
   c_args: ['-DG_LOG_DOMAIN="NocteHello"'],
   install: true,
 )
